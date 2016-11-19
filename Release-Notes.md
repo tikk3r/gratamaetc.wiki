@@ -1,4 +1,4 @@
-Release 0.1
+v0.1
 ===========
 First functioning version of the ETC. Below is a list of features:
 
